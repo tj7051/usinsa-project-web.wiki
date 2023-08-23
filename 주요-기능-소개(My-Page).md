@@ -90,7 +90,7 @@ public interface MemberRepository extends JpaRepository<MemberEntity, String> {
 <details>
 <summary> 회원 정보 수정 화면 </summary>
 
-![회원 정보 수정](https://github.com/tj7051/usinsa-project-web/blob/main/usinsa-web%20screen/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85/id%20%EC%A4%91%EB%B3%B5%EC%B2%B4%ED%81%AC.gif)
+![회원 정보 수정](https://github.com/tj7051/usinsa-project-web/blob/main/usinsa-web%20screen/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95.gif)
 </details>
 
 ---
@@ -195,7 +195,7 @@ public interface MemberRepository extends JpaRepository<MemberEntity, String> {
 <details>
 <summary> 비밀번호 수정 화면 </summary>
 
-![비밀번호 수정](https://github.com/tj7051/usinsa-project-web/blob/main/usinsa-web%20screen/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85/id%20%EC%A4%91%EB%B3%B5%EC%B2%B4%ED%81%AC.gif)
+![비밀번호 수정](https://github.com/tj7051/usinsa-project-web/blob/main/usinsa-web%20screen/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%88%98%EC%A0%95.gif)
 </details>
 
 ---
@@ -280,5 +280,5 @@ public interface MemberRepository extends JpaRepository<MemberEntity, String> {
 <details>
 <summary> 회원 탈퇴 화면 </summary>
 
-![회원 탈퇴](https://github.com/tj7051/usinsa-project-web/blob/main/usinsa-web%20screen/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85/id%20%EC%A4%91%EB%B3%B5%EC%B2%B4%ED%81%AC.gif)
+![회원 탈퇴](https://github.com/tj7051/usinsa-project-web/blob/main/usinsa-web%20screen/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80/%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4.gif)
 </details>
